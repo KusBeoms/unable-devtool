@@ -1,3 +1,4 @@
+/* Upstream @Author: tackchen */
 import {config} from './config';
 import {IS} from './util';
 

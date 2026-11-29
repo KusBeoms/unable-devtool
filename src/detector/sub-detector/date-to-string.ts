@@ -1,3 +1,4 @@
+/* Upstream @Author: tackchen */
 import {clearLog, log} from '../../utils/log';
 import {Detector} from '../detector';
 import {DetectorType} from 'src/utils/enum';

@@ -1,3 +1,4 @@
+/* Upstream @Author: tackchen */
 import {DetectorType} from 'src/utils/enum';
 import {config} from './config';
 

@@ -1,3 +1,4 @@
+/* Upstream @Author: theajack */
 import {config} from '../utils/config';
 import RegToStringDetector from './sub-detector/reg-to-string';
 import DefineIdDetector from './sub-detector/define-id';

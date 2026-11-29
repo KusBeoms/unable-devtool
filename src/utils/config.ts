@@ -1,3 +1,4 @@
+/* Upstream @Author: tackchen */
 import {IConfig} from '../type';
 import {closeWindow} from './close-window';
 

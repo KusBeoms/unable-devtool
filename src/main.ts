@@ -1,3 +1,4 @@
+/* Upstream @Author: tackchen */
 import './utils/log';
 import {disableKeyAndMenu} from './utils/key-menu';
 import {initInterval} from './utils/interval';

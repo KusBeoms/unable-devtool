@@ -1,3 +1,4 @@
+/* Upstream @Author: tackchen */
 import {closeWindow} from 'src/utils/close-window';
 import {config} from 'src/utils/config';
 import {DetectorType} from 'src/utils/enum';

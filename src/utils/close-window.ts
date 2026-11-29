@@ -1,3 +1,4 @@
+/* Upstream @Author: tackchen */
 import {config} from './config';
 import {native} from './util';
 // import {clearDDInterval} from './interval';

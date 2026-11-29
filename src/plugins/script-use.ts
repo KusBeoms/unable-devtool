@@ -1,3 +1,4 @@
+/* Upstream @Author: chenzhongsheng */
 export function checkScriptUse () {
   if ('undefined' === typeof window || !window.document) return null;
   const dom = document.querySelector('[unable-devtool-auto]');
