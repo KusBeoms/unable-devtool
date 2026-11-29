@@ -1,3 +1,5 @@
+/* Upstream @Author: tackchen */
+import {readFileSync} from 'fs';
 import {nodeResolve} from '@rollup/plugin-node-resolve';
 import {babel} from '@rollup/plugin-babel';
 import dts from 'rollup-plugin-dts';
@@ -15,6 +17,9 @@ const extensions = ['.ts', '.d.ts', '.js'];
 
 const inputFile = resolveRootPath('src/index.ts');
 
+const license = readFileSync(resolveRootPath('LICENSE'), 'utf8').trimEnd();
+const banner = `/*!\n * Includes code from theajack/disable-devtool (tackchen).\n${license}\n */`;
+
 const config = [
   {
     // 编译typescript, 生成 js 文件
@@ -23,9 +28,10 @@ const config = [
       file: resolveRootPath('npm/unable-devtool.min.js'),
       format: 'umd',
       name: 'UnableDevtool',
+      banner,
     },
     plugins: [
-      uglify(),
+      uglify({output: {comments: /^!/}}),
       commonjs(),
       yaml(),
       typescript(),
@@ -46,6 +52,7 @@ const config = [
     output: {
       file: resolveRootPath('npm/index.d.ts'),
       format: 'es',
+      banner,
     },
     plugins: [dts()],
   },

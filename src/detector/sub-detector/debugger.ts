@@ -1,3 +1,4 @@
+/* Upstream @Author: tackchen */
 import {Detector} from '../detector';
 import {DetectorType} from 'src/utils/enum';
 import {now, IS} from 'src/utils/util';

@@ -1,3 +1,4 @@
+/* Upstream @Author: chenzhongsheng */
 import {DetectorType} from './utils/enum';
 
 export interface IConfig {

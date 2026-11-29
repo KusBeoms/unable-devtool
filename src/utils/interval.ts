@@ -1,3 +1,4 @@
+/* Upstream @Author: tackchen */
 import {IUnableDevtool} from '../type';
 import {Detector} from '../detector/detector';
 import {config} from './config';

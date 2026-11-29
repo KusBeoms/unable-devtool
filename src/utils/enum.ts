@@ -1,3 +1,4 @@
+/* Upstream @Author: tackchen */
 export enum DetectorType {
   Unknown = -1,
   RegToString = 0, // 根据正则检测
